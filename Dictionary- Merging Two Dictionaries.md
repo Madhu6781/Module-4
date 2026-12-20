@@ -11,7 +11,7 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-See [`Question-1.py`](Question-1.py)
+See [`Question-2.py`](Question-2.py)
 
 ```python
 dict1 = {'a': 1, 'b': 2}
@@ -30,7 +30,7 @@ print("Merged Dictionary:", merged_dict)
 
 ## Output
 
-![Question-1.py Output](screenshots/Question-1.png)
+![Question-2.py Output](screenshots/Question-2.png)
 
 ## Result
 

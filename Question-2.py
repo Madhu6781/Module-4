@@ -1,6 +1,12 @@
-list1 = [10, 20, 30, 40]
+dict1 = {'a': 1, 'b': 2}
+dict2 = {'b': 3, 'c': 4}
 
-try:
-    print("Element at index 5:", list1[5])
-except IndexError:
-    print("You're out of list range")
+
+def merge(d1, d2):
+    return {**d1, **d2}
+
+
+merged_dict = merge(dict1, dict2)
+print("Dictionary 1:", dict1)
+print("Dictionary 2:", dict2)
+print("Merged Dictionary:", merged_dict)

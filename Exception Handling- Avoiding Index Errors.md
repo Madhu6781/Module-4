@@ -12,7 +12,7 @@ To write a Python program that handles an **IndexError** when trying to access a
 
 ## 🧾 Program
 
-See [`Question-2.py`](Question-2.py)
+See [`Question-4.py`](Question-4.py)
 
 ```python
 list1 = [10, 20, 30, 40]
@@ -25,7 +25,7 @@ except IndexError:
 
 ## Output
 
-![Question-2.py Output](screenshots/Question-2.png)
+![Question-4.py Output](screenshots/Question-4.png)
 
 ## Result
 

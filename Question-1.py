@@ -1,12 +1,12 @@
-dict1 = {'a': 1, 'b': 2}
-dict2 = {'b': 3, 'c': 4}
+import math
 
 
-def merge(d1, d2):
-    return {**d1, **d2}
+class cse:
+    def mech(self, r):
+        area = math.pi * (r ** 2)
+        print(f"Area of the circle: {area:.2f}")
 
 
-merged_dict = merge(dict1, dict2)
-print("Dictionary 1:", dict1)
-print("Dictionary 2:", dict2)
-print("Merged Dictionary:", merged_dict)
+radius = float(input("Enter the radius of the circle: "))
+obj = cse()
+obj.mech(radius)

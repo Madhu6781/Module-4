@@ -12,7 +12,7 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 ## 🧾 Program
 
-See [`Question-4.py`](Question-4.py)
+See [`Question-1.py`](Question-1.py)
 
 ```python
 import math
@@ -31,7 +31,7 @@ obj.mech(radius)
 
 ## Output
 
-![Question-4.py Output](screenshots/Question-4.png)
+![Question-1.py Output](screenshots/Question-1.png)
 
 ## Result
 

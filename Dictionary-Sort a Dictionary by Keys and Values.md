@@ -31,7 +31,7 @@ To write a Python program that sorts a dictionary's:
 
 ## 🧪Program
 
-See [`Question-5.py`](Question-5.py)
+See [`Question-3.py`](Question-3.py)
 
 ```python
 dictionary = {
@@ -51,7 +51,7 @@ print("Sorted by Values:", sorted_by_values)
 
 ## Sample Output
 
-![Question-5.py Output](screenshots/Question-5.png)
+![Question-3.py Output](screenshots/Question-3.png)
 
 ## Result
 

@@ -13,7 +13,7 @@ To write a Python program that counts the number of lines in a text file `story.
 
 ## 🧾 Program
 
-See [`Question-3.py`](Question-3.py)
+See [`Question-5.py`](Question-5.py)
 
 ```python
 import os
@@ -31,7 +31,7 @@ print("Number of lines not starting with 'T':", count)
 
 ## Output
 
-![Question-3.py Output](screenshots/Question-3.png)
+![Question-5.py Output](screenshots/Question-5.png)
 
 ## Result
 

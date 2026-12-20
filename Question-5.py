@@ -1,13 +1,11 @@
-dictionary = {
-    'banana': 'yellow',
-    'apple': 'red',
-    'grape': 'purple',
-    'kiwi': 'green'
-}
+import os
 
-sorted_by_keys = dict(sorted(dictionary.items()))
-sorted_by_values = dict(sorted(dictionary.items(), key=lambda item: item[1]))
+file_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "story.txt")
+count = 0
 
-print("Original Dictionary:", dictionary)
-print("Sorted by Keys:", sorted_by_keys)
-print("Sorted by Values:", sorted_by_values)
+with open(file_path, "r") as file:
+    for line in file:
+        if line and line[0] != 'T':
+            count += 1
+
+print("Number of lines not starting with 'T':", count)

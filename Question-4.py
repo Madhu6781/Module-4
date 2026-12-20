@@ -1,12 +1,6 @@
-import math
+list1 = [10, 20, 30, 40]
 
-
-class cse:
-    def mech(self, r):
-        area = math.pi * (r ** 2)
-        print(f"Area of the circle: {area:.2f}")
-
-
-radius = float(input("Enter the radius of the circle: "))
-obj = cse()
-obj.mech(radius)
+try:
+    print("Element at index 5:", list1[5])
+except IndexError:
+    print("You're out of list range")
