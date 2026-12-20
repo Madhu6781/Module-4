@@ -13,8 +13,6 @@ To write a Python program that counts the number of lines in a text file `story.
 
 ## 🧾 Program
 
-See [`Question-5.py`](Question-5.py)
-
 ```python
 import os
 

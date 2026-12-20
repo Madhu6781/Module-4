@@ -11,8 +11,6 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-See [`Question-2.py`](Question-2.py)
-
 ```python
 dict1 = {'a': 1, 'b': 2}
 dict2 = {'b': 3, 'c': 4}

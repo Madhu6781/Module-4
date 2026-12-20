@@ -12,8 +12,6 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 ## 🧾 Program
 
-See [`Question-1.py`](Question-1.py)
-
 ```python
 import math
 

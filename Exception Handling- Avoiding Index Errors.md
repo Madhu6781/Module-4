@@ -12,8 +12,6 @@ To write a Python program that handles an **IndexError** when trying to access a
 
 ## 🧾 Program
 
-See [`Question-4.py`](Question-4.py)
-
 ```python
 list1 = [10, 20, 30, 40]
 

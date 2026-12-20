@@ -31,8 +31,6 @@ To write a Python program that sorts a dictionary's:
 
 ## 🧪Program
 
-See [`Question-3.py`](Question-3.py)
-
 ```python
 dictionary = {
     'banana': 'yellow',
